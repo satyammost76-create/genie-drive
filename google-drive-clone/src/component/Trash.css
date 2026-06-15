@@ -1,0 +1,74 @@
+/* ===============================
+   TRASH PAGE WRAPPER
+================================ */
+.trash-wrapper {
+  padding: 12px 24px 24px;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.trash-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #7f1d1d;
+}
+
+.dark .trash-title {
+  color: #fecaca;
+}
+
+/* ===============================
+   SUBTITLE
+================================ */
+.trash-subtitle {
+  font-size: 14px;
+  color: #b91c1c;
+  margin-bottom: 18px;
+}
+
+/* ===============================
+   WARNING BANNER
+================================ */
+.trash-warning {
+  background: rgba(254, 202, 202, 0.6);
+  border: 1px dashed #dc2626;
+  color: #7f1d1d;
+
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.dark .trash-warning {
+  background: rgba(127, 29, 29, 0.5);
+  color: #fecaca;
+}
+
+/* ===============================
+   GRID
+================================ */
+.trash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+/* ===============================
+   EMPTY STATE
+================================ */
+.trash-empty {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.trash-empty h3 {
+  font-size: 18px;
+  color: #7f1d1d;
+}
+
+.trash-empty p {
+  font-size: 14px;
+  color: #9f1239;
+}

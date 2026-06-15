@@ -1,0 +1,114 @@
+/* ===============================
+   HEADER WRAPPER (STRONG GLASS)
+================================ */
+.header {
+  position: sticky;
+  top: 16px;
+  z-index: 30;
+
+  margin: 0 16px 20px;
+  padding: 14px 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  /* 🔥 STRONGER GLASS (content hide kare) */
+  background: rgba(248, 250, 252, 0.92);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+
+  border-radius: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+
+  box-shadow:
+    0 16px 40px rgba(2, 6, 23, 0.18),
+    inset 0 1px 0 rgba(255,255,255,0.55);
+
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* DARK MODE */
+.dark .header {
+  background: rgba(2, 6, 23, 0.92);
+  backdrop-filter: blur(22px) saturate(160%);
+
+  border: 1px solid rgba(148, 163, 184, 0.18);
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+
+/* ===============================
+   TITLE
+================================ */
+.header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  color: #020617;
+}
+
+.dark .header h2 {
+  color: #e5e7eb;
+}
+
+/* ===============================
+   SEARCH BAR (SOLID GLASS)
+================================ */
+.header input {
+  width: 340px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.95);
+  font-size: 14px;
+  color: #020617;
+
+  transition:
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.header input::placeholder {
+  color: #64748b;
+}
+
+/* FOCUS */
+.header input:focus {
+  border-color: rgba(99, 102, 241, 0.7);
+  box-shadow:
+    0 0 0 4px rgba(99, 102, 241, 0.25),
+    0 10px 24px rgba(99, 102, 241, 0.35);
+}
+
+/* DARK INPUT */
+.dark .header input {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #e5e7eb;
+}
+
+.dark .header input::placeholder {
+  color: #94a3b8;
+}
+
+.dark .header input:focus {
+  border-color: rgba(34, 211, 238, 0.7);
+  box-shadow:
+    0 0 0 4px rgba(34, 211, 238, 0.25),
+    0 10px 24px rgba(34, 211, 238, 0.35);
+}
+
+/* ===============================
+   RIGHT ACTIONS
+================================ */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

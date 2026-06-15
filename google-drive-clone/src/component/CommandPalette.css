@@ -1,0 +1,63 @@
+.cp-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.75);
+  backdrop-filter: blur(8px);
+  z-index: 999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 120px;
+}
+
+.cp-box {
+  width: 520px;
+  border-radius: 18px;
+  background: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.98),
+    rgba(2, 6, 23, 0.98)
+  );
+  box-shadow: 0 40px 80px rgba(0,0,0,0.6);
+  padding: 14px;
+  color: #e5e7eb;
+}
+
+.cp-box input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: none;
+  outline: none;
+  background: rgba(2, 6, 23, 0.8);
+  color: #e5e7eb;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.cp-list {
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.cp-item {
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.cp-item:hover {
+  background: rgba(148, 163, 184, 0.15);
+}
+
+.cp-empty {
+  padding: 14px;
+  opacity: 0.6;
+}
+
+.cp-hint {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.6;
+  text-align: center;
+}
